@@ -254,3 +254,43 @@ Tot slot heb ik website inspiraties er ook bij gezet, zodat ik niet steeds lang 
 - zie feedback justus & charley.
 
 
+
+
+# 27-11-2026 / vrijdag (voortgang & retrospect) [sprint 1]
+
+## **Belangrijke theorie aantekeningen:**
+
+**Dual Coding Theory:** Het opslaan van theorie, van je korte geheugen naar je lange geheugen, door tekst te combineren met visuele elementen, zoals mindmaps of diagrammen, of gewoon tekeningen.
+
+**Sensory Semantic Theory:** Tijdens het brainstormen of ideeën bedenken, ga je meteen tekenen waar je aan dacht. Hetgeen dat je tekent komt vaak niet helemaal overeen met wat je in je hoofd had. Beeld komt directer in je hoofd dan tekst.
+
+**Visuele Hierarchie:** Hierarchie van je ontwerp, wat valt op, en wat niet, dik, dun, kleur, etc. 
+
+**Harmonie:** Kleuren naast elkaar op de kleurenpalette, die dus bijna hetzelfde zijn.
+
+**Contrast:** Kleuren tegenover elkaar op de kleurenpalette, die elkaar dus complimenteren.
+
+
+## **Feedback moment (Justus & Charley)**
+
+- Probeer ook wat meer over jezelf te vertellen. Je vertelt dat dit je achtergrond en identiteit is, maar toon dat ook aan. Waarom maak je bijvoorbeeld verschillende keuzes voor verschillende afbeeldingen. Dit kan ook door een sectie te hebben met afbeeldingen/foto's puur die je zelf hebt gemaakt.
+
+
+## **Retrospect & Zelfevaluatie**
+
+**Begin opdracht**
+
+![begin](readme-images/retrospect1.jpeg)
+
+- We moesten met z'n 4'en deze schetsen beoordelen van 1 tot 10. Dit deden we op basis van pracht, proffesionaliteit, of het te begrijpen was zonder de tekst, of de geschreven tekst duidelijk was, of het ergens op sloeg, en of er moeite in was gestopt. Linksboven zie je een schets waar veel aandacht voor is gegeven met kleur, gedachtegang, duidelijkheid etc. Rechtsonder zie je een schets dat geen sense maak (ik vond de fontein t slechtste). 
+
+![zelfevo](readme-images/zelfevo1.jpeg)
+
+- De zelfevaluatie spreekt voor zich.
+
+
+
+
+
+
+
